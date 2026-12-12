@@ -20,11 +20,21 @@ Prever, a partir de informações genéticas, se um paciente possui ou não cân
 
 ```plaintext
 Genomic-Data-for-Cancer/
-│── Genomic Data for Cancer.ipynb # Notebook com todo o projeto
-│── gene_expression.xlsx # Base de dados para treinamento e teste
-│── Novos Dados.xlsx # Arquivo com novos dados para prever 
-│── Arquivo_Gene_Previsao # Arquivo com as previsões
-│── README.md # Este arquivo
+│
+├── data/
+│   ├── input/
+│   │   └── Novos_Dados.xlsx
+│   │
+│   └── raw/
+│       └── gene_expression.csv
+│
+├── notebooks/
+│   └── 01_modelagem_e_treinamento.ipynb
+│
+├── outputs/
+│   └── Arquivo_Gene_Previsao.xlsx
+│
+└── README.md
 ```
 ## 🔄 Etapas Realizadas
 
